@@ -1,0 +1,10 @@
+url,tipo,criticidad
+https://www.bbva.com.ar/,home,alta
+https://online.bbva.com.ar/fnetcore/login/index.html,banca online,alta
+https://www.bbva.com.ar/empresas.html,empresas,media
+https://www.galicia.ar/personas,home,alta
+https://onlinebanking.bancogalicia.com.ar/login,banca online,alta
+https://www.galicia.ar/empresas,empresas,media
+https://www.santander.com.ar/personas,home,alta
+https://www2.personas.santander.com.ar/obp-webapp/angular/#!/login,banca online,alta
+https://www.santander.com.ar/empresas,empresas,media
